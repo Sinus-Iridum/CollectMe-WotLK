@@ -1,0 +1,7 @@
+CollectMe v0.7
+
+- Added button to open the add-on on the blizzard pet/mount tab as suggested by
+  Mazzop.
+- Added a graphical options menu.
+- Added filters to hide groups (like PVP, not obtainable anymore, trading card
+  game,...) of pets and mounts from the missing and the ignore list.

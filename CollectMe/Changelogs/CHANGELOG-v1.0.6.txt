@@ -1,0 +1,4 @@
+CollectMe v1.0.6
+
+- Added gray question mark for empty 3D preview images (thanks GUP).
+- Updated drop information for Lil' Smoky and Pet Bombling.

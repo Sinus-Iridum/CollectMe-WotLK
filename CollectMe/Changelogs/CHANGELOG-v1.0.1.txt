@@ -1,0 +1,5 @@
+CollectMe v1.0.1
+
+- Fixed error when character doesn't have a companion.
+- Possible fix for math.random error.
+- Possible fix for engineering/tailoring mounts (again ^^).

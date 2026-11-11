@@ -1,0 +1,4 @@
+CollectMe v1.0.3
+
+- Re-tagged as release since the log-in error seems to be fixed in the latest betas.
+- Temporary disabled notification messages.

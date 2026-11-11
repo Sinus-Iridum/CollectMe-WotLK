@@ -1,0 +1,4 @@
+CollectMe v0.9.2
+
+- Fixed error on log-in.
+- Fixed forced auto-dismount when summoning a companion on moving forward.

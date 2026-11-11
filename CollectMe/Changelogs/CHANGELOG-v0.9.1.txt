@@ -1,0 +1,6 @@
+CollectMe v0.9.1
+
+- Added option to turn on and off the 3d model preview (off by default).
+- Added close button in 3d model preview as suggested by Tolerant.
+- Added option to summon pet on moving forward as suggested by DeathCab727 (off by
+  default).

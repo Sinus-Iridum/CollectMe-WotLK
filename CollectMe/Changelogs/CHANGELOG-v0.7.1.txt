@@ -1,0 +1,6 @@
+CollectMe v0.7.1
+
+- Fixed error which appeared on first log-in when updating from 0.6 to 0.7.
+- Fixed error that companions/mounts on filtered list showed up as unknown to the
+  add-on.
+- Fixed error on tailoring and engineering mounts.

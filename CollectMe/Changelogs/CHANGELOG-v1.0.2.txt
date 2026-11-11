@@ -1,0 +1,4 @@
+CollectMe v1.0.2
+
+- Added stealth check to prevent from breaking stealth on summoning a companion while
+  moving forward.

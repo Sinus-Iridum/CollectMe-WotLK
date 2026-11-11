@@ -1,0 +1,4 @@
+CollectMe v0.9
+
+- Added possibility do get directly into the configuration menu /cm config.
+- Added priority based random companion summoning.

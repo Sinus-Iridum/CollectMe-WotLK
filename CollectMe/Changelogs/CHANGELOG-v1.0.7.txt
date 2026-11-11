@@ -1,0 +1,5 @@
+CollectMe v1.0.7
+
+- Updated many missing 3D previews for companion pets and mounts.
+- Updated some information about pets or mounts.
+- Corrected some small spelling errors.
